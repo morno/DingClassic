@@ -1,8 +1,8 @@
-## Interface: 110100, 20505, 11509, 16001
+## Interface: 120105, 20506, 11509, 16001
 ## Title: Ding Classic
 ## Notes: A modular addon to send customizable messages to chat channels.
 ## Author: Morno
-## Version: 1.0.19
+## Version: 1.0.20
 ## IconTexture: Interface\AddOns\DingClassic\Icons\DingClassic_64x64
 ## Category: Chat & Communication
 ## SavedVariables: DingClassicDB
@@ -10,4 +10,8 @@
 Libs.xml
 
 DingClassic.lua
+Chat.lua
+Options.lua
+Gratz.lua
+Debug.lua
 Localization.lua
